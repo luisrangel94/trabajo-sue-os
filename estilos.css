@@ -1,0 +1,60 @@
+body {
+    background-color: #00ffaa;
+    color: #ffffff;
+    margin: 0;
+    padding: 50px;
+}
+
+.seccion-principal {
+    width: 80%;
+    max-width: 900px;
+    height: auto;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: rgb(15, 74, 0);
+    border-radius: 15px;
+}
+
+.destacar {
+    color: #005713;
+    font-weight: bold;
+    background-color: #00ffae;
+    padding: 2px 6px;
+    border-radius: 5px;
+}
+
+#titulo-principal {
+    text-align: center;
+    font-size: 4.2rem;
+    border-bottom: 6px solid #00ffb7;
+    padding-bottom: 10px;
+}
+
+.referencias {
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 2px solid #00ff22;
+    font-size: 0.85em;
+    color: #000000;
+    background-color: #00ff99;
+    padding: 15px 20px;
+    border-radius: 10px;
+    list-style-type: square;
+}
+
+.referencias li {
+    margin-bottom: 8px;
+}
+
+.referencias li:last-child {
+    margin-bottom: 0;
+}
+
+.firma {
+    text-align: center;
+    background-color: #004e1a;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-weight: bold;
+}
